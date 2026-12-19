@@ -1,0 +1,86 @@
+@media (min-width: 1080px) and (max-width: 3000px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 125%;
+        padding-bottom: 40px;
+        display: flex; 
+        margin-top: 0px;
+    }
+
+    .backmisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 100%;
+        width: 540%;
+        margin-top: 35px;
+        margin-right: 20px;
+        margin-left: 3%;
+    }
+
+    .misi{
+        margin-top: 15px;
+        margin-bottom: 19px;
+        padding-left: 20px;
+    }
+
+}
+
+@media (min-width: 900px) and (max-width: 1080px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 100%;
+        display: flex; 
+        margin-top: 0px;
+    }
+
+    .backmisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 125%;
+        width: 540%;
+        margin-top: 35px;
+        margin-right: 20px;
+        margin-left: 3%;
+    }
+
+    .misi{
+        margin-top: 15px;
+        margin-bottom: 19px;
+        padding-left: 20px;
+    }
+
+}
+
+@media (min-width: 300px) and (max-width: 900px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 100%;
+        display: block; 
+        margin-top: 0px;
+    }
+
+    .backmisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 125%;
+        width: 95%;
+        margin-top: 15%;
+        margin-right: 3%;
+        margin-left: 3%;
+    }
+
+    .misi{
+        margin-top: 29%;
+        margin-bottom: 19px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+}
+
+.wajib{
+    font-weight: bold;
+    color: rgb(74, 224, 94);
+}

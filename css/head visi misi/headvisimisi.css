@@ -1,0 +1,40 @@
+@media (min-width: 900px) and (max-width: 3000px){
+    .headvisimisi{
+        background-color: rgb(241, 222, 196);
+        display: flex;
+        margin-top: 200px;
+        height: 30px;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 900px) {
+    .headvisimisi {
+        background-color: rgb(241, 222, 196);
+        display: block;
+        margin-top: 200px;
+        height: 35px;
+        padding-top: 7px;
+    }
+
+    .TVisi {
+        justify-self: center;
+        margin-bottom: 6%;
+        margin-top: 0px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 900px) {
+    .TMisi {
+    justify-self: center;
+    width: auto;
+    margin-bottom: 2%;
+    margin-top: 10%;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+    .TMisi {
+    justify-self: center;
+    margin-top: 10%;
+    }
+}

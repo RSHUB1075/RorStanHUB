@@ -1,0 +1,88 @@
+@media (min-width: 1080px) and (max-width: 3000px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 125%;
+        padding-bottom: 40px;
+        display: flex; 
+        margin-top: 0px;
+    }
+
+    .backvisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 100%;
+        width: 540%;
+        margin-top: 35px;
+        margin-left: 20px;
+        margin-right: 3%;
+    }
+
+    .visi {
+        display: block;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        margin-left: 11px;
+        margin-right: 7px;
+    }
+
+}
+
+@media (min-width: 900px) and (max-width: 1080px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 300px;
+        padding-bottom: 40px;
+        display: flex; 
+        margin-top: 0px;
+    }
+
+    .backvisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 100%;
+        width: 540%;
+        margin-top: 35px;
+        margin-left: 20px;
+        margin-right: 3%;
+    }
+
+    .visi {
+        display: block;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        margin-left: 11px;
+        margin-right: 7px;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 900px) {
+    .backvisimisi {
+        background-color: rgb(241, 222, 196);
+        height: 100%;
+        padding-bottom: 40px;
+        display: block; 
+        padding-top: 5px;
+    }
+
+    .backvisi {
+        border-radius: 25px;
+        background-color: white;
+        height: 100%;
+        width: 95%;
+        margin-top: 0px;
+        margin-left: 3%;
+        margin-right: 3%;
+    }
+
+    .visi {
+        display: block;
+        margin-top: 0px;
+        margin-bottom: 20px;
+        margin-left: 11px;
+        margin-right: 7px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

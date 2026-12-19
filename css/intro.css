@@ -1,0 +1,141 @@
+@media (min-width: 1080px) and (max-width: 3000px) {
+    .base {
+        width: 675px;
+        background-color: #D8D2C2;
+        padding-left: 1%;
+        padding-bottom: 1%;
+        padding-right: 1%;
+        padding-top: 1%;
+        margin-top: 9%;
+    }
+
+    .imglogo {
+        width: inherit;
+    }
+
+    .RorStan {
+        text-align: center;
+        font-weight: bold;
+        font-family: sans-serif;
+        font-size: 33px;
+        margin-bottom: 0px;
+        margin-top: 23px;
+    }
+
+    .Descripsi {
+        text-align: center;
+        font-family: Verdana;
+        font-size: 180%;
+        font-style: italic;
+        margin-top: 25.2px;
+    }
+
+}
+
+@media (min-width: 900px) and (max-width: 1080px) {
+    .base {
+        width: 475px;
+        background-color: #D8D2C2;
+        padding-left: 1%;
+        padding-bottom: 1%;
+        padding-right: 1%;
+        padding-top: 1%;
+        margin-top: 9%;
+    }
+
+    .imglogo {
+        width: inherit;
+    }
+
+    .RorStan {
+        text-align: center;
+        font-weight: bold;
+        font-family: sans-serif;
+        font-size: 27px;
+        margin-bottom: 0px;
+        margin-top: 12px;
+    }
+
+    .Descripsi {
+        text-align: center;
+        font-family: Verdana;
+        font-size: 150%;
+        font-style: italic;
+        margin-top: 14px;
+    }
+
+}
+
+@media (min-width: 500px) and (max-width: 900px) {
+    .base {
+        width: 275px;
+        background-color: #D8D2C2;
+        padding-left: 1%;
+        padding-bottom: 1%;
+        padding-right: 1%;
+        padding-top: 1%;
+        margin-top: 9%;
+    }
+
+    .imglogo {
+        width: inherit;
+    }
+
+    .RorStan {
+        text-align: center;
+        font-weight: bold;
+        font-family: sans-serif;
+        font-size: 22px;
+        margin-bottom: 0px;
+        margin-top: 12px;
+    }
+
+    .Descripsi {
+        text-align: center;
+        font-family: Verdana;
+        font-size: 99%;
+        font-style: italic;
+        margin-top: 14px;
+    }
+
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+    .base {
+        width: 225px;
+        background-color: #D8D2C2;
+        padding-left: 1%;
+        padding-bottom: 1%;
+        padding-right: 1%;
+        padding-top: 1%;
+        margin-top: 13.5%;
+    }
+
+    .imglogo {
+        width: inherit;
+    }
+
+    .RorStan {
+        text-align: center;
+        font-weight: bold;
+        font-family: sans-serif;
+        font-size: 20px;
+        margin-bottom: 0px;
+        margin-top: 12px;
+    }
+
+    .Descripsi {
+        text-align: center;
+        font-family: Verdana;
+        font-size: 97%;
+        font-style: italic;
+        margin-top: 9px;
+    }
+
+}
+
+.card {
+    justify-items: center;
+    
+}
+

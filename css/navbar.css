@@ -1,0 +1,110 @@
+.back {
+    background-color: rgb(217, 207, 199);
+}
+
+.bodys {
+    background-color: rgb(249, 248, 246);
+    margin: 0px;
+}
+
+@media (min-width: 900px) and (max-width: 1080px) {
+    .Judul {
+        margin-left: 20%;
+        margin-right: 20%;
+        margin-bottom: 3.5%;
+        padding-top: 1%;
+        text-align: center;
+        margin-top: 0px;
+        font-size: 300%;
+    }
+    
+    .intro{
+        margin-right: 15%;
+        font-size: 165%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+
+    .memory{ 
+        font-size: 165%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+
+    .pople{
+        margin-left: 15%;
+        font-size: 165%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 900px) {
+    .Judul {
+        margin-left: 20%;
+        margin-right: 20%;
+        margin-bottom: 4%;
+        padding-top: 1%;
+        text-align: center;
+        margin-top: 0px;
+        font-size: 200%;
+    }
+    
+    .intro{
+        margin-right: 8%;
+        font-size: 140%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+
+    .memory{ 
+        font-size: 140%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+
+    .pople{
+        margin-left: 8%;
+        font-size: 140%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+}
+
+
+@media (min-width: 1080px) and (max-width: 3000px) {
+    .Judul {
+        margin-left: 20%;
+        margin-right: 20%;
+        padding-top: 0.3%;
+        margin-bottom: 2.6%;
+        text-align: center;
+        margin-top: 0px;
+        font-size: 385%;
+    }
+    
+    .intro{
+        margin-right: 20%;
+        font-size: 200%;
+        font-family: 'Franklin Gothic Medium';
+        color: grey;
+    }
+
+    .memory{ 
+        font-size: 200%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+
+    .pople{
+        margin-left: 20%;
+        font-size: 200%;
+        font-family: 'Franklin Gothic Medium';
+        color: gray;
+    }
+}
+
+.menu{
+    padding-bottom: 0.5%;
+    text-align: center;
+}
